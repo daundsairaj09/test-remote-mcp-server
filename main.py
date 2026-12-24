@@ -7,13 +7,25 @@ import aiosqlite
 from fastmcp import FastMCP
 
 
-# ============================================================
-# 1. DATABASE CONFIGURATION
-# ============================================================
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+import os
+import tempfile
+import sqlite3
+import aiosqlite
+import json
+
+from fastmcp import FastMCP
+
+# Use a writable temporary directory
+BASE_DIR = tempfile.gettempdir()
+
 DB_PATH = os.path.join(BASE_DIR, "expenses.db")
-CATEGORIES_PATH = os.path.join(BASE_DIR, "categories.json")
+
+# Categories file remains alongside main.py
+CATEGORIES_PATH = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)),
+    "categories.json"
+)
 
 print(f"Database path: {DB_PATH}")
 
