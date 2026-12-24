@@ -356,15 +356,6 @@ wheels = [
 ]
 
 [[package]]
-name = "fastcp"
-version = "1.0.6.1"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/01/70/e05a5653c5a1c955d930ce2366b6cafa1ba57ffe0be81731de213a1f3e83/fastcp-1.0.6.1.tar.gz", hash = "sha256:c17d344aff04a125d9cd4500e20a5c4a5e1406bc7aff2555c5edf231767c9b1b", size = 11659, upload-time = "2023-01-01T07:28:17.826Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/a0/b0/10de0184ad908f48e62710a0ef0de11a415219691d682be3544df5d9916e/fastcp-1.0.6.1-py3-none-any.whl", hash = "sha256:dfbcaf77fc3230561ab2d659f2393624863e3c457b572fe1a61d10f99e33f642", size = 11563, upload-time = "2023-01-01T07:28:15.566Z" },
-]
-
-[[package]]
 name = "fastmcp"
 version = "4.2.10"
 source = { registry = "https://pypi.org/simple" }
@@ -439,14 +430,12 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "aiosqlite" },
-    { name = "fastcp" },
     { name = "fastmcp" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "aiosqlite", specifier = ">=0.22.1" },
-    { name = "fastcp", specifier = ">=1.0.6.1" },
     { name = "fastmcp", specifier = ">=4.2.10" },
 ]
 

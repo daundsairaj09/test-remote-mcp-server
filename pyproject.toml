@@ -1,20 +1,12 @@
 [project]
 name = "first-remote-mcp-server"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-authors = [
-    { name = "daundsairaj09", email = "sairaj.22311634@viit.ac.in" }
-]
+description = "Expense Tracker MCP Server"
 requires-python = ">=3.12"
 dependencies = [
     "aiosqlite>=0.22.1",
-    "fastcp>=1.0.6.1",
     "fastmcp>=4.2.10",
 ]
-
-[project.scripts]
-first-remote-mcp-server = "first_remote_mcp_server:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
